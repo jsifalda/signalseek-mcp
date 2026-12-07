@@ -2,6 +2,8 @@
 
 [![M8ven Score](https://m8ven.ai/badge/mcp/jsifalda-signalseek-mcp-14ersf?v=ae70c2dc1b2e59414ee0db2cb8799155)](https://m8ven.ai/mcp/jsifalda-signalseek-mcp-14ersf?s=readme)
 
+[![SignalSeek MCP connector](https://glama.ai/mcp/connectors/io.github.jsifalda/signalseek/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.jsifalda/signalseek)
+
 # SignalSeek MCP server
 
 Someone on Reddit is asking for what you sell right now. Ask your AI agent, and SignalSeek shows you who they are, with a drafted reply.
