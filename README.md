@@ -59,7 +59,9 @@ This repo is an Antigravity plugin (`plugin.json`, `mcp_config.json`).
 2. Start the sign-in yourself.
    - App: open **Plugins** > **Installed**. Under **MCP Servers**, click **Authenticate** next to signalseek. If you don't see **MCP Servers**, set **Settings** > **General** > **Interface Layout** to **Software Engineering**.
    - CLI: run `/mcp`, select signalseek and choose **Authenticate**.
-3. Your browser opens. Sign in to SignalSeek and approve.
+3. Your browser opens. Sign in to SignalSeek, approve, and copy the authorization code.
+   - App: paste it into **Enter authorization code** and click **Submit**.
+   - CLI: paste it in the terminal.
 4. Ask: "List my SignalSeek campaigns."
 
 ## Connect in Gemini CLI
