@@ -56,8 +56,11 @@ Workspace rules can block custom MCP servers. OpenAI can rename these menus, see
 This repo is an Antigravity plugin (`plugin.json`, `mcp_config.json`).
 
 1. Install the plugin from this repo, or from the Antigravity Marketplace when it is listed.
-2. Antigravity opens your browser when the server connects. Sign in to SignalSeek and approve.
-3. Ask: "List my SignalSeek campaigns."
+2. Start the sign-in yourself.
+   - App: open **Plugins** > **Installed**. Under **MCP Servers**, click **Authenticate** next to signalseek. If you don't see **MCP Servers**, set **Settings** > **General** > **Interface Layout** to **Software Engineering**.
+   - CLI: run `/mcp`, select signalseek and choose **Authenticate**.
+3. Your browser opens. Sign in to SignalSeek and approve.
+4. Ask: "List my SignalSeek campaigns."
 
 ## Connect in Gemini CLI
 
